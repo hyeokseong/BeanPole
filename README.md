@@ -94,4 +94,3 @@ beanPole/
 - UI 는 `.ui` 파일 없이 코드로 만들고, 스타일은 `buildBeanPoleStyle.qss` 에서만 정합니다.
 - 노드 이름은 팀 네이밍 컨벤션 V2(`{Side}_{Function}_{PartName}_{Position}_{Index}_{Seq}_{Descriptor}`)를 따릅니다. `nameConvention` 모듈은 임포트하지 않고 코어 안에 같은 규칙을 내장해 사용합니다.
 - 코드를 수정할 때마다 버전을 0.01 올리고, `buildBeanPole.py` / `buildBeanPoleUI.py` / `buildBeanPoleUsd.py` 의 `VERSION` 을 같은 값으로 맞춥니다. UI 하단에 표시되며 서로 다르면 "버전 불일치"로 나타납니다.
-- 이 PC 에는 Maya 가 없어 정적 검사(`npx pyright`)만 하고, 실제 동작은 Maya 에서 확인합니다.
